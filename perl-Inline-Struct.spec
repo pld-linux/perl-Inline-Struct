@@ -8,7 +8,7 @@ Summary:	Inline::Struct - Manipulate C structs directly from Perl
 Summary(pl.UTF-8):	Inline::Struct - dostęp do struktur C z poziomu Perla
 Name:		perl-Inline-Struct
 Version:	0.06
-Release:	4
+Release:	5
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
