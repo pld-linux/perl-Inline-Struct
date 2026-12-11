@@ -7,16 +7,17 @@
 Summary:	Inline::Struct - Manipulate C structs directly from Perl
 Summary(pl.UTF-8):	Inline::Struct - dostęp do struktur C z poziomu Perla
 Name:		perl-Inline-Struct
-Version:	0.06
-Release:	5
+Version:	0.30
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Inline/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	a12b18f058361f4a3df4d39a67440bbd
+# Source0-md5:	4f56a44042cedc71b7addcb0eef8a28b
 URL:		http://search.cpan.org/dist/Inline-Struct/
 BuildRequires:	perl-Inline-C >= 0.42
 BuildRequires:	perl-devel >= 1:5.8.0
+BuildRequires:	perl-Parse-RecDescent
 BuildRequires:	rpm-perlprov >= 4.1-13
 Requires:	perl-Inline-C >= 0.42
 BuildArch:	noarch
@@ -50,6 +51,8 @@ rm -rf $RPM_BUILD_ROOT
 
 %{__make} install \
 	DESTDIR=$RPM_BUILD_ROOT
+
+%{__rm} $RPM_BUILD_ROOT%{perl_vendorlib}/Inline/Struct.pod
 
 %clean
 rm -rf $RPM_BUILD_ROOT
